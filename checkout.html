@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pinogost — Checkout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container">
+      <h1>Pinogost — Checkout</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="checkout">
+      <h2 id="productTitle">Selected product</h2>
+      <form id="checkoutForm">
+        <div class="form-row">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" required />
+        </div>
+        <div class="form-row">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" required />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="e.g. +213XXXXXXXXX" required />
+        </div>
+        <div class="form-row">
+          <label for="stateSelect">State (Wilaya)</label>
+          <select id="stateSelect" required>
+            <option value="">Choose state</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="municipalitySelect">Municipality</label>
+          <select id="municipalitySelect" required>
+            <option value="">Loading municipalities…</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <button id="confirmBtn" type="submit" class="btn primary">Confirm Purchase</button>
+        </div>
+      </form>
+
+      <div id="thankYou" class="thankyou hidden">
+        <p>Thank you for purchasing from our website. We will contact you to confirm the information and answer any questions. Thank you! ☺️</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Pinogost</div>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>
